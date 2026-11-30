@@ -1,0 +1,8 @@
+[project]
+name = "adaptive-derivation-operator"
+version = "0.1.0"
+description = "Research baseline for the adaptive derivation operator D=*"
+requires-python = ">=3.10"
+
+[tool.setuptools]
+packages = ["adaptive_derivation"]
