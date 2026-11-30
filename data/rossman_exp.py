@@ -3,7 +3,7 @@ use_dict=True
 use_scaler=False
 init_emb=False
 split_contins=True
-samp_size = 100000
+samp_size = 1000000
 #samp_size = 0
 
 import math, keras, datetime, pandas as pd, numpy as np, keras.backend as K
